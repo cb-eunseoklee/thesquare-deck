@@ -1,0 +1,17 @@
+# 내부 기밀 원본 자료 — 공개 저장소에 올리지 않음
+1fde1bd5-*.pdf
+67b25b60-*.pdf
+더마그램_PoC_본계약제안_최종.pptx
+클리닉브릿지 회사소개서_한독제약 (1).pptx
+
+.DS_Store
+**/.DS_Store
+
+# 렌더링 임시 파일
+_montage*.png
+_pg-*.png
+_hi-*.png
+_crop*.png
+
+# Office 임시 잠금 파일
+~$*
